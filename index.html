@@ -5,7 +5,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Javascript Flash Course</title>
-    <link rel="stylesheet" href="./main.css" />
+    <link rel="stylesheet" href="/main.css"  />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -88,7 +88,6 @@
                     stroke-width="6"
                   />
                 </svg>
-              </button>
             </li>
             <li><a href="#home">Home</a></li>
             <li><a href="#gallery">Gallery</a></li>
@@ -100,25 +99,25 @@
               <div>
                 <a href="#">
                   <img
-                    src="./assets/socials/DiscordLogo.png"
+                    src="/assets/socials/DiscordLogo.png"
                     alt="Discord logo"
                   />
                 </a>
                 <a href="#">
                   <img
-                    src="./assets/socials/YoutubeLogo.png"
+                    src="/assets/socials/YoutubeLogo.png"
                     alt="Youtube logo"
                   />
                 </a>
                 <a href="#">
                   <img
-                    src="./assets/socials/TwitterLogo.png"
+                    src="/assets/socials/TwitterLogo.png"
                     alt="Twitter logo"
                   />
                 </a>
                 <a href="#">
                   <img
-                    src="./assets/socials/InstagramLogo.png"
+                    src="/assets/socials/InstagramLogo.png"
                     alt="Instagram logo"
                   />
                 </a>
@@ -132,7 +131,7 @@
     <main>
       <section id="home" class="container greeting-section">
         <div class="left-side">
-          <h1 id="greeting">Good Afternoon!</h1>
+          <h1 id="greeting">Good Afternoon</h1>
           <p id="weather">Retrieving weather information...</p>
           <div class="weather-group">
             <input
@@ -169,11 +168,10 @@
       </section>
 
       <section id="gallery" class="gallery-section">
-        <img src="" alt="" />
-
-        <div class="thumbnails">
-          
+        <div class="main-image">
+          <img id="displayed-image" src="" alt="Main Image" />
         </div>
+        <div class="thumbnails" id="thumbnails"></div>
       </section>
 
       <section id="products" class="container products-section">
@@ -181,26 +179,22 @@
           <input type="radio" checked="true" id="all" name="products" />
           <label for="all">
             All
-            <span class="product-amount">3</span>
+            <span class="product-amount" id="all-count">0</span>
           </label>
           <input type="radio" id="paid" name="products" />
           <label for="paid">
             Paid
-            <span class="product-amount">2</span>
+            <span class="product-amount" id="paid-count">0</span>
           </label>
           <input type="radio" id="free" name="products" />
           <label for="free">
             Free
-            <span class="product-amount">1</span>
+            <span class="product-amount" id="free-count">0</span>
           </label>
-
           <span class="glider"></span>
         </div>
-
-        <div class="products-area">
-          
-       </div>
-
+      
+        <div class="products-area" id="products-area"></div>
       </section>
 
       <section id="faqs" class="container faqs-section">
@@ -241,7 +235,9 @@
       </section>
     </main>
 
-    <footer></footer>
+    <footer class="year"> &copy;
+      <span data-date="year"></span>
+      copyright</footer>
 
     <script src="main.js"></script>
 
